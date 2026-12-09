@@ -1,0 +1,23 @@
+.btn-selecao {
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 1px 2px 4px;
+    border: 4px solid transparent; /* reserva espaço para a borda */
+    background-color: #f0f0f0;     /* cor padrão */
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Estado selecionado */
+.btn-selecao[data-selected="true"] {
+    background-color: #999;
+    border: 4px solid #fff;
+}
+
+.aba-ativa {
+    display: block !important;
+}
+.aba-inativa {
+    display: none !important;
+}

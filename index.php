@@ -18,12 +18,16 @@
                 }
             }
     </script>
+    
+    
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="btns.css">
     <link rel="stylesheet" href="midle.css">
     <link id="cardCSS" rel="stylesheet" href="./card.css">
     
     <link id="cardCSS" rel="stylesheet" href="reset.css">
+
+    <link rel="stylesheet" href="./StyleBtnSlecionado.css">
 
     <script src="./cardScript/cardsCadastrados.js" defer></script>
     <script src="./cardScript/btnCardNav.js" defer></script>
@@ -98,7 +102,13 @@
             <div class="areaEditavel">
                 <div class="conteudo">
                     <div class="areaConteudo">
-                        <div class="slide 02">
+                        <div class="btncmentariosArea" style="width: 100%; height: 20%; display: flex; align-items:center; justify-content:center;">
+                            
+                            <button id="btn-selecao-01" class="btn-selecao" type="button">Trabalhos</button>
+                            <button id="btn-selecao-02" class="btn-selecao" type="button">Avaliações</button>
+                            
+                        </div>
+                        <div id="SlideArea" class="slide 02">
                             <div class="areaSlide" id="areaSlide">              
                             </div>
                             <div class="areaEsfumadaEsquerda"></div>
@@ -106,11 +116,17 @@
                             <button class="scroll-btn scroll-left-btn" id="scrollLeftBtn"></button>
                             <button class="scroll-btn scroll-right-btn" id="scrollRightBtn"></button>
                         </div>
+
+                        <div id="avaliacoesGoogle" style="display: none;">
+                            <!-- Onde os comentários do Google vão aparecer -->
+                        </div>
+                        
                     </div>
                 </div>
             </div>
         </div>
     </div>
     <div class="bottom"></div>
+    <script src="./btnSelecionado.js"></script>
 </body>
 </html>
